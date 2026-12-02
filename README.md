@@ -1,44 +1,29 @@
-# Chief Lore Control — community archive
+# Chief Lore Control — claim submissions
 
 Content for [the live case board](https://djsierraaccountabilityreport.com/).
-The website is hosted separately. This repository holds the public entries, not server access or website code.
 
-## Suggest an update
+## Submit a claim
 
-Use **Issues → New issue** for a proposed addition or correction. Include the exact wording, a public source, and the date if known. Issues are proposals: opening one does not publish it to the website.
+[Open the claim form](https://github.com/ioandre/chief-lore-content/issues/new?template=update.yml). Supply what was said, its context and a public source. Submissions are public and do not appear on the website automatically.
 
-To edit directly, open **claims.json**, click the pencil, make your change, and choose **Propose changes / Create pull request**. You do not need access to the web server. A maintainer reviews and merges the pull request into `main`. The website checks `main` every three minutes; allow around five minutes for a merged change to appear.
+Only the site owner can approve and publish entries. Public contributors have no write access to repository files, website code or the server. Pull requests and GitHub Actions are disabled. The website never downloads or executes repository scripts: it reads only validated plain-text entries from claims.json on main.
 
-## Entry format
+Keep submissions to this person's reported tech, business and career statements. Include the exact quote, public source URL, and date or recording timestamp when available. Do not include passwords, private contact details, intimate/medical/family information, or personal legal allegations. A statement being made does not mean its contents are true.
 
-```json
-{
-  "id": 28,
-  "source": "Public post or recording; include a timestamp if relevant",
-  "category": "Tech",
-  "title": "Short descriptive heading",
-  "claim": "A faithful paraphrase of what was said, attributed to its source.",
-  "aside": "An optional-in-spirit but required-in-format editorial side note.",
-  "status": "unverified",
-  "source_url": "https://example.com/public-source",
-  "statement_date": "2026-12-02"
-}
-```
+## Owner: approve and publish
 
-`source_url` and `statement_date` are optional; omit them when unknown. All other fields are required. The outer file is a JSON array. Use commas between entries. Plain text only; HTML is displayed as text.
+1. Review the submitted claim and its source. Do not accept unsupported or unrelated content.
+2. Add the accepted entry to claims.json using GitHub's pencil button, and commit to main.
+3. Close the submission with a note that it has been added. A label or closed issue alone does not publish it.
 
-- Keep an existing `id` unchanged, even when moving the entry. This preserves links from the live site. Use a new unused positive integer for additions; never recycle deleted IDs.
-- Existing categories: Retail, Careers, Tech, Operations, Internet lore.
-- Status options: `unverified`, `owner-confirmed`, `disputed`, `corrected`.
-- **Start new entries as `unverified`.** Only the site owner should mark attribution `owner-confirmed`. This means the owner confirms the statement was made; it does not establish that the statement is true.
-- Preserve uncertainty and the distinction between a reported statement, evidence, and commentary.
-- Do not include passwords, private contact details, intimate/medical/family information, or personal legal allegations. Keep to the archive's tech, business and career scope.
-- Submissions, commits and revision history here are public. Link public sources only. Do not upload the private source document.
+The Dell checks the accepted content every three minutes. The site shows its content publication time and revision under **Updates and corrections**. No computer needs to remain signed in.
 
-## Publication and recovery
+## Content format (owner only)
 
-Only the `claims.json` file on `main` is read by the website. The server never downloads or executes scripts from this repository. Invalid JSON, duplicate IDs, missing fields or unsafe source links stop publication and leave the previous version online. There is a limit of 500 entries and 1 MB per file.
+The outer file is a JSON array. Each entry has id, source, category, title, claim, aside and status. Optional fields: source_url (HTTPS only) and statement_date (YYYY-MM-DD).
 
-To undo content, revert the relevant commit or restore the previous `claims.json` using GitHub. The next successful check republishes that version. The site shows its content publication time and revision in **Updates and corrections**.
+Preserve existing IDs; use a new unused positive integer for each addition. Existing categories are Retail, Careers, Tech, Operations and Internet lore. Statuses are unverified, owner-confirmed, disputed and corrected. Mark attribution owner-confirmed only after checking that the statement was made; this is not verification of the story itself.
 
-The original 27 entries are owner-confirmed paraphrases of selected statements from a community list. Original source-list item numbers are retained; they are not independently authenticated source recordings.
+Plain text is escaped. Invalid JSON, duplicate IDs, unknown fields, unsafe source links and oversized submissions stop publication and leave the last working site online. No HTML, CSS, JavaScript, template or server setting is imported from this repository. To undo a content change, revert its commit or restore an earlier claims.json.
+
+The original 27 entries are owner-confirmed paraphrases of selected statements from a community list. Original list item numbers are retained; they are not independently authenticated recordings.
