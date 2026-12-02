@@ -1,1 +1,51 @@
-
+name: Submit a claimed statement
+description: Submit what was said and a public source for the owner to review.
+title: "[Claim] "
+body:
+  - type: markdown
+    attributes:
+      value: "Claim submissions only. This form is public. Your submission will be reviewed and will not be published to the website automatically. Do not include private or sensitive information."
+  - type: input
+    id: title
+    attributes:
+      label: Short claim title
+    validations:
+      required: true
+  - type: dropdown
+    id: category
+    attributes:
+      label: Category
+      options:
+        - Retail
+        - Careers
+        - Tech
+        - Operations
+        - Internet lore
+    validations:
+      required: true
+  - type: textarea
+    id: statement
+    attributes:
+      label: What did he say?
+      description: Give the exact wording where possible and enough context to understand it.
+    validations:
+      required: true
+  - type: input
+    id: source
+    attributes:
+      label: Public source link
+      description: Link the public post, clip or recording. No private messages or personal information.
+    validations:
+      required: true
+  - type: input
+    id: date
+    attributes:
+      label: Date or recording timestamp
+      description: Include it if known.
+  - type: checkboxes
+    id: scope
+    attributes:
+      label: Confirmation
+      options:
+        - label: This reports a statement he made, not an assertion that the story is true. It contains no private or sensitive personal information.
+          required: true
