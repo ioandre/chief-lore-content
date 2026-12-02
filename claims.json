@@ -1,0 +1,245 @@
+[
+  {
+    "source": "Original community list, item 1",
+    "category": "Retail",
+    "title": "The Kroger era",
+    "claim": "The supplied list attributes a claim of having worked for Kroger.",
+    "aside": "Every cinematic universe needs an origin story.",
+    "id": 1,
+    "status": "owner-confirmed"
+  },
+  {
+    "source": "Original community list, item 3",
+    "category": "Retail",
+    "title": "The Albertsons crossover",
+    "claim": "The list also attributes a claim of having worked for Albertsons.",
+    "aside": "The grocery-store expanded universe.",
+    "id": 2,
+    "status": "owner-confirmed"
+  },
+  {
+    "source": "Original community list, item 4",
+    "category": "Retail",
+    "title": "The $100 billion merger explanation",
+    "claim": "The list reports a claim that Albertsons had $100 billion in outstanding debt and that this was why its merger with Kroger did not proceed. This page has not verified that figure or explanation.",
+    "aside": "A merger post-mortem, apparently available in aisle four.",
+    "id": 3,
+    "status": "owner-confirmed"
+  },
+  {
+    "source": "Original community list, item 5",
+    "category": "Careers",
+    "title": "Engineer. Agent. Busy calendar.",
+    "claim": "The list attributes a claim of being both an NSA engineer and an agent.",
+    "aside": "The out-of-office message must be incredible.",
+    "id": 4,
+    "status": "owner-confirmed"
+  },
+  {
+    "source": "Original community list, item 9a–b",
+    "category": "Tech",
+    "title": "The 4chan infrastructure arc",
+    "claim": "The list attributes claims of physically helping move 4chan's servers and previously being a moderator or administrator there.",
+    "aside": "Moving boxes, moderating threads. A full-service operation.",
+    "id": 5,
+    "status": "owner-confirmed"
+  },
+  {
+    "source": "Original community list, item 11",
+    "category": "Tech",
+    "title": "A tax on every gigabyte",
+    "claim": "The list reports a claim that the United States was introducing a per-gigabyte bandwidth tax. This page does not establish that such a policy exists.",
+    "aside": "Please keep your download receipts.",
+    "id": 6,
+    "status": "owner-confirmed"
+  },
+  {
+    "source": "Original community list, item 13",
+    "category": "Tech",
+    "title": "The international data-centre tour",
+    "claim": "The list attributes a claim of having data centres in Frankfurt, Toronto and the United States, including Lenoir, North Carolina.",
+    "aside": "More locations than this website has developers.",
+    "id": 7,
+    "status": "owner-confirmed"
+  },
+  {
+    "source": "Original community list, item 14",
+    "category": "Tech",
+    "title": "Japan: expansion pack pending",
+    "claim": "The list reports a claim of trying to establish a data centre in Japan, with bureaucracy described as the obstacle.",
+    "aside": "The final boss is a form in triplicate.",
+    "id": 8,
+    "status": "owner-confirmed"
+  },
+  {
+    "source": "Original community list, item 15",
+    "category": "Operations",
+    "title": "North Carolina needs a technician",
+    "claim": "The list reports a statement that there was no technician available for the North Carolina operation.",
+    "aside": "A global footprint. A local staffing problem.",
+    "id": 9,
+    "status": "owner-confirmed"
+  },
+  {
+    "source": "Original community list, item 16",
+    "category": "Operations",
+    "title": "The technician pay update",
+    "claim": "The list attributes statements about paying technicians $21 per hour and giving one technician a $6 hourly raise.",
+    "aside": "Somewhere, a spreadsheet has just been opened.",
+    "id": 10,
+    "status": "owner-confirmed"
+  },
+  {
+    "source": "Original community list, item 17",
+    "category": "Operations",
+    "title": "Chief Heart Officer wanted",
+    "claim": "The list attributes a statement about hiring a Chief Heart Officer because the role should exist.",
+    "aside": "Finally, a C-suite position with feelings.",
+    "id": 11,
+    "status": "owner-confirmed"
+  },
+  {
+    "source": "Original community list, item 19",
+    "category": "Operations",
+    "title": "HR gets a sequel",
+    "claim": "The list reports a statement about dismissing an HR employee and hiring a replacement.",
+    "aside": "Human Resources 2: Resources Reallocated.",
+    "id": 12,
+    "status": "owner-confirmed"
+  },
+  {
+    "source": "Original community list, item 23",
+    "category": "Careers",
+    "title": "The Afghanistan chapter",
+    "claim": "The list attributes a claim of having served in Afghanistan. No service record has been checked for this page.",
+    "aside": "Another chapter in a very long CV.",
+    "id": 13,
+    "status": "owner-confirmed"
+  },
+  {
+    "source": "Original community list, item 24",
+    "category": "Careers",
+    "title": "The Navy rank entry",
+    "claim": "The supplied list records the phrase “Staff Sarge” as a claimed Navy rank. The wording is preserved as reported, not validated as a rank or service history.",
+    "aside": "Filed exactly as the list tells it.",
+    "id": 14,
+    "status": "owner-confirmed"
+  },
+  {
+    "source": "Original community list, item 25",
+    "category": "Internet lore",
+    "title": "Motherboard meme credits",
+    "claim": "The list attributes a claim of creating motherboard-damage memes from the early 2000s.",
+    "aside": "Please remember the original poster in your acceptance speech.",
+    "id": 15,
+    "status": "owner-confirmed"
+  },
+  {
+    "source": "Original community list, item 26",
+    "category": "Tech",
+    "title": "The enormous data centre",
+    "claim": "The list attributes a claim of having owned a large data centre.",
+    "aside": "Scale: large. Supporting floor plan: not supplied here.",
+    "id": 16,
+    "status": "owner-confirmed"
+  },
+  {
+    "source": "Original community list, item 27",
+    "category": "Careers",
+    "title": "The Microsoft chapter",
+    "claim": "The list attributes a claim of having worked for Microsoft.",
+    "aside": "This CV now requires a table of contents.",
+    "id": 17,
+    "status": "owner-confirmed"
+  },
+  {
+    "source": "Original community list, item 28",
+    "category": "Careers",
+    "title": "Golf with the President",
+    "claim": "The list attributes claims of being friends with Donald Trump and playing golf at Mar-a-Lago. This page has not independently verified the connection.",
+    "aside": "Networking, but with considerably smaller balls.",
+    "id": 18,
+    "status": "owner-confirmed"
+  },
+  {
+    "source": "Original community list, item 29",
+    "category": "Tech",
+    "title": "Everyone's in the contacts list",
+    "claim": "The list reports a claim of knowing the CEO of CoreSite and people at other major providers.",
+    "aside": "The address book requires enterprise storage.",
+    "id": 19,
+    "status": "owner-confirmed"
+  },
+  {
+    "source": "Original community list, item 30",
+    "category": "Tech",
+    "title": "The Equinix prediction",
+    "claim": "The list attributes a prediction that Equinix would eventually dissolve. It is a reported prediction, not a statement about the company's actual condition.",
+    "aside": "Forecast model: a conversation.",
+    "id": 20,
+    "status": "owner-confirmed"
+  },
+  {
+    "source": "Original community list, item 31",
+    "category": "Retail",
+    "title": "Buc-ee's side quest",
+    "claim": "The list reports a claim of applying for an Assistant General Manager position at Buc-ee's and similar retail roles.",
+    "aside": "The career tree has unlocked a beaver.",
+    "id": 21,
+    "status": "owner-confirmed"
+  },
+  {
+    "source": "Original community list, item 33",
+    "category": "Retail",
+    "title": "The California exit prediction",
+    "claim": "The list attributes a claim that Kroger planned to leave California entirely in Q3 2025. The document is being catalogued; that assertion has not been fact-checked here.",
+    "aside": "A very specific prediction gets its own shelf.",
+    "id": 22,
+    "status": "owner-confirmed"
+  },
+  {
+    "source": "Original community list, item 34",
+    "category": "Internet lore",
+    "title": "The comedy-story origin credit",
+    "claim": "The list attributes a claim of being the person behind Fluffy's “Racist Gift Basket” story.",
+    "aside": "Add comedy consultant to the credits.",
+    "id": 23,
+    "status": "owner-confirmed"
+  },
+  {
+    "source": "Original community list, item 35",
+    "category": "Internet lore",
+    "title": "The RAM meme origin story",
+    "claim": "The list attributes a claim of creating a TikTok meme involving children showing off RAM at school.",
+    "aside": "An unusually memory-intensive school day.",
+    "id": 24,
+    "status": "owner-confirmed"
+  },
+  {
+    "source": "Original community list, item 37",
+    "category": "Careers",
+    "title": "The Florida CDL chapter",
+    "claim": "The list attributes a claim of obtaining a commercial driving licence in Florida. The source's speculation about the vehicle type is not repeated here.",
+    "aside": "The CV is now road-legal. Allegedly.",
+    "id": 25,
+    "status": "owner-confirmed"
+  },
+  {
+    "source": "Original community list, item 38",
+    "category": "Careers",
+    "title": "The APC speedrun",
+    "claim": "The list attributes claims of serving in the Marines and driving armoured personnel carriers at “80/90” on roads. The source does not specify the speed unit.",
+    "aside": "Units missing. Dramatic potential intact.",
+    "id": 26,
+    "status": "owner-confirmed"
+  },
+  {
+    "source": "Original community list, item 42–43",
+    "category": "Careers",
+    "title": "The Border Patrol update",
+    "claim": "The list first records an application to Border Patrol, then a claim of getting the job. This page has not verified employment.",
+    "aside": "The CV has acquired another expansion pack.",
+    "id": 27,
+    "status": "owner-confirmed"
+  }
+]
