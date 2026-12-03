@@ -1,0 +1,31 @@
+name: Report an entry
+description: Flag a published community entry. Three different people reporting it hides it automatically.
+title: "[Report] "
+body:
+  - type: markdown
+    attributes:
+      value: "Use this to report a community entry that is wrong, abusive, private, spam or otherwise should not be published. Entries reported by three different people are hidden automatically. Reports are public."
+  - type: input
+    id: entry
+    attributes:
+      label: Entry number
+      description: The number after C on the entry, for example 41 for C41.
+    validations:
+      required: true
+  - type: dropdown
+    id: reason
+    attributes:
+      label: Reason
+      options:
+        - Contains personal or private information
+        - Not a real statement or no valid source
+        - Abusive or hateful
+        - Spam
+        - Other
+    validations:
+      required: true
+  - type: textarea
+    id: details
+    attributes:
+      label: Details
+      description: Optional. Do not repeat personal information.
