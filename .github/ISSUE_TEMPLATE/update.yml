@@ -1,14 +1,18 @@
 name: Submit a claimed statement
-description: Submit what was said and a public source for the owner to review.
+description: Send in what was said and a public source. It is published automatically if it passes the checks.
 title: "[Claim] "
 body:
   - type: markdown
     attributes:
-      value: "Claim submissions only. This form is public. Your submission will be reviewed and will not be published to the website automatically. Do not include private or sensitive information."
+      value: |
+        **Public form. Entries that pass automatic checks go on the website within a few minutes, labelled "Unreviewed · Community". Nobody reads them first and nothing about them is confirmed.**
+
+        Entries are held back (not published) if they contain contact details, addresses, links in the text, usernames, sensitive topics (medical, sexual, family or legal allegations), strong language, text that is not in English, or no public source. Please do not include private or sensitive information. A statement being made does not mean its contents are true.
   - type: input
     id: title
     attributes:
       label: Short claim title
+      description: 8 to 120 characters.
     validations:
       required: true
   - type: dropdown
@@ -27,14 +31,14 @@ body:
     id: statement
     attributes:
       label: What did he say?
-      description: Give the exact wording where possible and enough context to understand it.
+      description: The exact wording where possible, with enough context to understand it. 20 to 1000 characters. No links here; use the source field.
     validations:
       required: true
   - type: input
     id: source
     attributes:
       label: Public source link
-      description: Link the public post, clip or recording. No private messages or personal information.
+      description: An https link to the public post, clip or recording. No private messages, link shorteners or personal information.
     validations:
       required: true
   - type: input
@@ -47,5 +51,5 @@ body:
     attributes:
       label: Confirmation
       options:
-        - label: This reports a statement he made, not an assertion that the story is true. It contains no private or sensitive personal information.
+        - label: This reports a statement he made, not an assertion that the story is true. It contains no private or sensitive personal information. I understand it will be published automatically without review.
           required: true
