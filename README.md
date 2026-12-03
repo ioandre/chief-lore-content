@@ -2,28 +2,40 @@
 
 Content for [the live case board](https://djsierraaccountabilityreport.com/).
 
-## Submit a claim
+## Send in a claim
 
-[Open the claim form](https://github.com/ioandre/chief-lore-content/issues/new?template=update.yml). Supply what was said, its context and a public source. Submissions are public and do not appear on the website automatically.
+[Open the claim form](https://github.com/ioandre/chief-lore-content/issues/new?template=update.yml) (a free GitHub account is needed). Give a short title, a category, what was said, a public https source link and the date if known.
 
-Only the site owner can approve and publish entries. Public contributors have no write access to repository files, website code or the server. Pull requests and GitHub Actions are disabled. The website never downloads or executes repository scripts: it reads only validated plain-text entries from claims.json on main.
+**Claims that pass the automatic checks are published on the website within a few minutes, with the label "Unreviewed · Community".** Nobody reads them first, the site owner has not confirmed them, and a statement being made does not mean its contents are true.
 
-Keep submissions to this person's reported tech, business and career statements. Include the exact quote, public source URL, and date or recording timestamp when available. Do not include passwords, private contact details, intimate/medical/family information, or personal legal allegations. A statement being made does not mean its contents are true.
+Please keep entries to this person's reported tech, business and career statements, with an exact quote and a public source. Do not include passwords, private contact details, home or work addresses, usernames, or intimate, medical, family or legal-allegation material.
 
-## Owner: approve and publish
+## What is checked automatically
 
-1. Review the submitted claim and its source. Do not accept unsupported or unrelated content.
-2. Add the accepted entry to claims.json using GitHub's pencil button, and commit to main.
-3. Close the submission with a note that it has been added. A label or closed issue alone does not publish it.
+An entry is held back (not published, and not shown anywhere on the site) if it:
 
-The Dell checks the accepted content every three minutes. The site shows its content publication time and revision under **Updates and corrections**. No computer needs to remain signed in.
+- has no valid public https source link, uses a link shortener or an IP address, or has a link or web address in the text
+- contains an email address, @username, phone or card-like number, street address, postcode or IP address
+- touches medical, sexual, family or legal-allegation topics, contains strong language or slurs, or reads as shouting or spam
+- is not written in English (Latin script), is too short or too long, or repeats an existing entry
+- comes from an account that has already had 3 entries published in 24 hours, or arrives when 20 have just been published
 
-## Content format (owner only)
+These checks are software. They will miss things and will sometimes hold harmless entries. Held entries can be fixed by editing the issue (it is checked again every few minutes).
 
-The outer file is a JSON array. Each entry has id, source, category, title, claim, aside and status. Optional fields: source_url (HTTPS only) and statement_date (YYYY-MM-DD).
+## Taking an entry down
 
-Preserve existing IDs; use a new unused positive integer for each addition. Existing categories are Retail, Careers, Tech, Operations and Internet lore. Statuses are unverified, owner-confirmed, disputed and corrected. Mark attribution owner-confirmed only after checking that the statement was made; this is not verification of the story itself.
+- **Anyone:** use [Report an entry](https://github.com/ioandre/chief-lore-content/issues/new?template=report.yml). When three different people have reported an entry it is hidden automatically.
+- **You can also edit or close your own issue.** Closing it removes the entry from the site within a few minutes; editing it re-runs the checks.
+- **Site owner:** close the issue, or add a label named `hide`, `spam` or `rejected` to hide one entry. Adding the label `hide-all-community` to any open issue hides every community entry at once (an emergency stop). Removing the label brings them back.
 
-Plain text is escaped. Invalid JSON, duplicate IDs, unknown fields, unsafe source links and oversized submissions stop publication and leave the last working site online. No HTML, CSS, JavaScript, template or server setting is imported from this repository. To undo a content change, revert its commit or restore an earlier claims.json.
+## How it works
+
+The website checks this repository every three minutes. It reads the owner-curated file `claims.json` on `main`, and the open issues made with the claim form. It never downloads or runs code from here: issue text is treated as plain text, screened, and shown escaped. Community entries appear after the owner-confirmed ones and are numbered C plus the issue number. Entries are shown without the submitter's name, but the linked GitHub issue is public.
+
+Only the site owner can change `claims.json`, the website code or the server. Pull requests and GitHub Actions are disabled.
+
+## Owner-curated entries (`claims.json`)
+
+The outer file is a JSON array. Each entry has `id`, `source`, `category`, `title`, `claim`, `aside` and `status`. Optional fields: `source_url` (HTTPS only) and `statement_date` (YYYY-MM-DD). IDs are unique positive integers below 100000 (higher numbers are reserved for community entries); preserve existing IDs. Categories are Retail, Careers, Tech, Operations and Internet lore; community entries can only use these. Statuses are `unverified`, `owner-confirmed`, `disputed` and `corrected`. Mark an entry `owner-confirmed` only after checking that the statement was made; that is not verification of the story itself. Invalid JSON, duplicate IDs, unknown fields or unsafe links stop publication of the owner file and leave the last working site online. To undo a change, revert its commit.
 
 The original 27 entries are owner-confirmed paraphrases of selected statements from a community list. Original list item numbers are retained; they are not independently authenticated recordings.
