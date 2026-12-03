@@ -241,6 +241,59 @@
     "aside": "The CV has acquired another expansion pack.",
     "id": 27,
     "status": "owner-confirmed"
+  },
+  {
+    "source": "Original community list, item 7",
+    "category": "Tech",
+    "title": "The bitcoin vault",
+    "claim": "The list attributes a claim of having multiple billions of dollars stored as bitcoin. This page has not verified any holdings.",
+    "aside": "Hardware wallet not supplied for inspection.",
+    "id": 28,
+    "status": "unverified"
+  },
+  {
+    "source": "Original community list, item 9c",
+    "category": "Tech",
+    "title": "The subpoena chapter",
+    "claim": "The list attributes a claim of being subpoenaed for the location of 4chan's servers. This page has not seen any legal document.",
+    "aside": "Even the legal system wanted the floor plan.",
+    "id": 29,
+    "status": "unverified"
+  },
+  {
+    "source": "Original community list, item 10",
+    "category": "Operations",
+    "title": "The middle-of-the-night phone call",
+    "claim": "The list reports an episode in which he is described as pretending to be on the phone with police and the FBI about someone trying to break into a data centre in the middle of the night. \"Pretending\" is the list's description. This page has not verified the episode.",
+    "aside": "Hold music: not supplied.",
+    "id": 30,
+    "status": "unverified"
+  },
+  {
+    "source": "Original community list, item 32",
+    "category": "Retail",
+    "title": "The Kroger payout dispute",
+    "claim": "The list attributes a claim of having made a large amount of money from Kroger, and notes that official court documents, found through a web crawl, are said to state that he made only $10,000. This page has checked neither figure.",
+    "aside": "Two numbers, one grocery chain.",
+    "id": 31,
+    "status": "unverified"
+  },
+  {
+    "source": "Original community list, item 39",
+    "category": "Operations",
+    "title": "The parental threshold clause",
+    "claim": "The list reports a claim of a contract with his parents under which the company Live Video Grid must be given up if it reaches US$3.2 billion in assets, and a claim that he will be $10,000 in debt after paying investors. This page has seen no contract.",
+    "aside": "A growth plan with a built-in speed limit.",
+    "id": 32,
+    "status": "unverified"
+  },
+  {
+    "source": "Original community list, item 40",
+    "category": "Tech",
+    "title": "The Centrilogic connection",
+    "claim": "The list attributes a claim that his aunt owns Centrilogic. The list itself is unsure of the spelling. This page has not verified the relationship or the company.",
+    "aside": "Family business. Spelling: pending.",
+    "id": 33,
+    "status": "unverified"
   }
 ]
-
